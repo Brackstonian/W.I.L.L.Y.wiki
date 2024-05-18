@@ -6,9 +6,8 @@ Welcome to W.I.L.L.Y (**W**ebRTC **I**nteractive **L**ive **L**ayer **Y**ard), a
 ## Table of Contents
 - [Downloading the Application](#downloading-the-application)
 - [Preparing the Application](#preparing-the-application)
-- [Running the Application](#running-the-application)
 - [Common Issues](#common-issues)
-- [Contact and Support](#contact-and-support)
+- [Support](#support)
 
 ## Downloading the Application
 1. Visit the [Releases](https://github.com/Brackstonian/W.I.L.L.Y/releases) page of the W.I.L.L.Y repository.
