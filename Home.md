@@ -7,10 +7,10 @@ W.I.L.L.Y is an Electron application that allows users to share their screens an
 - **User-Friendly Interface:** Intuitive and easy-to-use interface designed for all skill levels.
 
 ## Table of Contents
-- [Getting Started](#getting-started)
-  - [Downloading the Application](downloading-the-application)
-  - [Preparing the Application](preparing-the-application)
-  - [Common Issues](common-issues)
+- [Getting Started](/getting-started)
+  - [Downloading the Application](/getting-started#downloading-the-application)
+  - [Preparing the Application](/getting-started#preparing-the-application)
+  - [Common Issues](/getting-started#common-issues)
 - [User Guide](#user-guide)
   - [Screen Sharing](screen-sharing)
   - [Using the Drawing Canvas](using-the-drawing-canvas)
