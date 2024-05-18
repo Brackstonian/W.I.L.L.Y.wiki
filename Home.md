@@ -1,5 +1,3 @@
-# Welcome to the W.I.L.L.Y Wiki
-
 # Introduction
 W.I.L.L.Y is an Electron application that allows users to share their screens and collaborate in real-time through a interactive drawing canvas. Whether you're working remotely or conducting a presentation, W.I.L.L.Y makes it easy to share ideas and provide feedback seamlessly.
 
