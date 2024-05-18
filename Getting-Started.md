@@ -7,7 +7,6 @@ Welcome to W.I.L.L.Y (**W**ebRTC **I**nteractive **L**ive **L**ayer **Y**ard), a
 - [Downloading the Application](#downloading-the-application)
 - [Preparing the Application](#preparing-the-application)
 - [Common Issues](#common-issues)
-- [Support](#support)
 
 ## Downloading the Application
 1. Visit the [Releases](https://github.com/Brackstonian/W.I.L.L.Y/releases) page of the W.I.L.L.Y repository.
@@ -20,3 +19,5 @@ Due to macOS security features, you might encounter a warning stating that the a
 2. Execute the following command:
    ```sh
    xattr -c /Applications/W.I.L.L.Y.app
+
+## Common Issues
